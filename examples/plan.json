@@ -1,0 +1,8 @@
+{
+  "name": "Demo carrier / Rev A",
+  "points": [
+    {"id":"TP1", "net":"USB input", "min_v":"4.75", "max_v":"5.25"},
+    {"id":"TP2", "net":"3V3 logic", "min_v":"3.15", "max_v":"3.45"},
+    {"id":"TP3", "net":"1V8 sensor", "min_v":"1.71", "max_v":"1.89"}
+  ]
+}

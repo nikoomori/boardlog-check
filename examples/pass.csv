@@ -1,0 +1,4 @@
+run,point,value,unit
+A01,TP1,5.04,V
+A01,TP2,3292,mV
+A01,TP3,1.81,V

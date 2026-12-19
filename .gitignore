@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.coverage
+.vscode/
+.idea/
+.DS_Store
+*.csv
+*.json
+*.html
+!examples/*.csv
+!examples/*.json
